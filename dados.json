@@ -1,0 +1,38 @@
+{
+    "1": {
+        "nome": "Hello Word",
+        "numero": 1,
+        "data": "27/03/2026",
+        "cor": "#c71a1a"
+    },
+    "2": {
+        "nome": "Hello Word",
+        "numero": 2,
+        "data": "27/03/2026",
+        "cor": "#440fd7"
+    },
+    "3": {
+        "nome": "Hello Word",
+        "numero": 3,
+        "data": "27/03/2026",
+        "cor": "#09e10d"
+    },
+    "4": {
+        "nome": "Hello Word",
+        "numero": 4,
+        "data": "28/03/2026",
+        "cor": "#d602f2"
+    },
+    "5": {
+        "nome": "Hello Word",
+        "numero": 5,
+        "data": "28/03/2026",
+        "cor": "#00ffee"
+    },
+    "6": {
+        "nome": "Hello Word",
+        "numero": 6,
+        "data": "28/03/2026",
+        "cor": "#fbff00"
+    }
+}

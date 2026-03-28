@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <form action="/add" method="POST">
+        <input type="text" name="nome" placeholder="Nome" required>
+        <input type="color" name="cor" required>
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <div class="lista">
+        {% for id, item in dados.items() %}
+            <div class="card" style="background-color: {{item.cor}}">
+                <h3>{{ item.nome }}</h3>
+                <p>Número: {{ item.numero }}</p>
+                <p>Data: {{ item.data }}</p>
+            </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>
